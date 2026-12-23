@@ -1,0 +1,1 @@
+# 纯标准库，无必需依赖；打包需 pyinstaller（见 build.py）

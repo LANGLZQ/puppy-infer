@@ -1,0 +1,6 @@
+[project]
+name="puppy-infer"
+version="1.0.0"
+description="小狗推理：本地模型注册表、显存估算、Ollama/llama.cpp 端点调用与基准测速"
+requires-python=">=3.9"
+dependencies=[]
